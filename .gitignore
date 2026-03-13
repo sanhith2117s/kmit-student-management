@@ -1,0 +1,67 @@
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+venv/
+.env/
+.venv/
+client/venv/
+
+# Python build
+build/
+dist/
+*.spec
+
+# =========================
+# PyInstaller
+# =========================
+*.manifest
+*.exe
+*.pkg
+
+# =========================
+# Flutter / Dart
+# =========================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Flutter build outputs
+build/
+scanner/build/
+
+# Android
+scanner/android/.gradle/
+scanner/android/local.properties
+
+# =========================
+# Generated caches
+# =========================
+**/__pycache__/
+**/*.pyc
+
+# =========================
+# Logs
+# =========================
+*.log

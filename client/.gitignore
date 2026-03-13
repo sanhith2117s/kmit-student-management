@@ -1,0 +1,6 @@
+Pip*
+__pycache__
+build
+dist
+generator.spec
+srvrcfg.py
